@@ -1,51 +1,41 @@
-# Bank Size Photo Crop — Easy CV BD | ব্যাংক সাইজ ছবি ক্রপ অনলাইন
+# ব্যাংক সাইজ ছবি ক্রপ 40×45mm — Bank Size Photo Crop Bangladesh
 
-**Bank size photo crop online for Bangladesh bank jobs.** Crop/resize your photo to bank application size with the Easy CV BD tool in your browser, then download for the online form. Public demo/SEO guide only, README only, no source code.
+বাংলাদেশ ব্যাংকের online আবেদনে ছবি লাগে নির্দিষ্ট **40mm × 45mm** মাপে, 25–100KB-এর মধ্যে। Easy CV BD-এর এই টুলে মোবাইলের ছবি upload করে ঠিক সেই মাপে crop করে আবেদনের উপযোগী ছবি download করা যায়।
 
-**বাংলাদেশের ব্যাংক চাকরির জন্য অনলাইন ব্যাংক সাইজ ছবি ক্রপ।** Easy CV BD টুল দিয়ে ব্রাউজারেই ছবি ব্যাংক আবেদনের সাইজে ক্রপ/রিসাইজ করে অনলাইন ফরমের জন্য ডাউনলোড করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই।
+👉 **[ব্যাংক সাইজ ছবি তৈরি করুন](https://easycvbd.com/tools/bank-size-photo-crop.php)**
 
-## Live tool / লাইভ টুল
+## সঠিক মাপ এক নজরে
 
-👉 https://easycvbd.com/tools/bank-size-photo-crop.php
+| বিষয় | ব্যাংক আবেদনের শর্ত |
+|---|---|
+| ছবির মাপ | 40mm × 45mm (প্রায় 472×531 pixel) |
+| ফাইল সাইজ | 25KB – 100KB |
+| ছবির বয়স | ৬ মাসের মধ্যে তোলা, রঙিন |
+| ব্যাকগ্রাউন্ড | সাদা বা হালকা |
 
-All tools / সব টুল: https://easycvbd.com/tools.php | Main site / মূল সাইট: https://easycvbd.com/
+বিজ্ঞপ্তিতে আলাদা শর্ত থাকলে সেটাই অনুসরণ করুন।
 
-## Features (English)
+## টুলটিতে যা আছে
 
-- Bank-job photo size crop/resize
-- Upload, adjust, download in browser
-- For bank online application forms
-- Mobile and computer friendly
+- **ছবি upload বা ক্যামেরায় তোলা** — গ্যালারি থেকে বাছুন অথবা সরাসরি তুলুন
+- **Live output preview** — crop-এর ফলাফল সঙ্গে সঙ্গে দেখা যায়
+- **Smart compression** — এক ক্লিকে ফাইল 100KB-এর মধ্যে নামানো যায়
+- **তিন ধরনের output** — Standard JPG, HD PNG ও Document PDF
 
-## ফিচারসমূহ (বাংলা)
+## কীভাবে ব্যবহার করবেন
 
-- ব্যাংক চাকরির ছবির সাইজে ক্রপ/রিসাইজ
-- ব্রাউজারেই আপলোড, অ্যাডজাস্ট, ডাউনলোড
-- ব্যাংক অনলাইন আবেদন ফরমের জন্য
-- মোবাইল ও কম্পিউটারে চলে
+1. ছবি upload করে মুখ ঠিকমতো রেখে crop করুন।
+2. Preview যাচাই করে প্রয়োজনে compression চালু করুন।
+3. Download করে ব্যাংকের online ফর্মে upload করুন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. Open the live tool and upload photo. / লাইভ টুল খুলে ছবি আপলোড করুন।
-2. Crop to bank size. / ব্যাংক সাইজে ক্রপ করুন।
-3. Download and upload to bank form. / ডাউনলোড করে ব্যাংক ফরমে আপলোড করুন।
+**সরকারি চাকরির ছবিও হবে?**
+সরকারি ফর্মে সাধারণত 300×300 pixel লাগে — তার জন্য [Govt Photo Resizer](https://easycvbd.com/tools/government-300x300-crop.php) ব্যবহার করুন।
 
-## Screenshot / স্ক্রিনশট
+**ব্যাংকের CV-ও লাগবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে ব্যাংক আবেদনের CV তৈরি করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## Keywords / কিওয়ার্ড
-
-bank size photo crop, bank job photo size bangladesh, ব্যাংক সাইজ ছবি ক্রপ, ব্যাংক চাকরির ছবি সাইজ, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Free to start?** Yes, in the browser.
-**Install needed?** No.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**ফ্রি শুরু করা যাবে কি?** হ্যাঁ, ব্রাউজারেই।
-**ইনস্টল লাগবে কি?** না।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — ব্যাংক আবেদন, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
